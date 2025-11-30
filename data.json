@@ -1,0 +1,30 @@
+[
+    {
+        "model": "petpals.Roles",
+        "fields": {
+          "title": "default_user",
+          "name": "Пользователь"
+        }
+    },
+    {
+        "model": "petpals.Genders",
+        "fields": {
+          "title": "male",
+          "name": "Самец"
+        }
+    },
+    {
+      "model": "petpals.Genders",
+      "fields": {
+        "title": "female",
+        "name": "Самка"
+      }
+    },
+    {
+      "model": "petpals.Genders",
+      "fields": {
+        "title": "not_defined",
+        "name": "Пол не определен"
+      }
+    }
+]
